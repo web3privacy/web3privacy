@@ -490,6 +490,7 @@ Feel free to contribute to this database via forking and submitting a PR via Git
 | [RPCh](https://rpch.net/) | RPCh is a privacy-preserving RPC service for wallets that detaches the user’s identity from all communication with the blockchain [Github](https://github.com/Rpc-h/RPCh) | - | - | - |
 | [Ethereum Portal Network](https://www.ethportal.net/) | Decentralized P2P overlay network on top of Ethereum devp2p for serving RPC requests.  | - | - | - | - |
 | [Spook](https://github.com/EdenBlockVC/spook) | Network traffic mixing service using the Nym network to anonymize Ethereum RPC calls.  | - | - | - | - |
+| [XRPC](https://xrpc.sh/privacy.html) | Zero-KYC, zero-logs multi-chain RPC (15 chains incl. ETH, Base, Arb, OP, Polygon, BSC, Solana, BTC, XMR) accessible over Tor v3 `.onion` and I2P `.b32.i2p` with zero Cloudflare challenges, anonymous PushTX broadcast, and XMR / Lightning L402 / USDC payments. | [Github](https://github.com/juanmenesesxcom-sudo/xrpc-mcp) | Production | Multi-chain | - |
 
 ## Storage
 | Project  | Description | GitHub | Product-readiness | Ecosystem | Team |
@@ -540,7 +541,8 @@ Feel free to contribute to this database via forking and submitting a PR via Git
 | [AsMatch](https://www.asmatch.app) | the only Web3 matching app that uses ZKPs to authenticate users’ on-chain credentials | - | - | - | - | - |
 | [Juno Analytics](https://juno.build/blog/introducing-juno-analytics-unlock-deeper-insights-with-privacy-in-mind) | simple, performant, and open-source web3 analytics solution designed with privacy in mind for the developers building decentralized dapps | [Docs](https://juno.build/docs/build/analytics#getting-started) | - | - | - |
 | [Buildoor](https://buildoor.xyz) | Privacy Focused Analytics | - | - | - | - |
-| [Sigle](https://www.sigle.io) | secured and open-source writing platform for web3 content creators, NFT projects, crypto analysts  | [Github](https://github.com/sigle/sigle) | - | - | - |
+| [Sigle](https://www.sigle.io) | secured and open-source writing platform for web3
+content creators, NFT projects, crypto analysts  | [Github](https://github.com/sigle/sigle) | - | - | - |
 | [FLock.io](https://flock.io/) | A native Web3 Data Privacy solution for Artificial Intelligence. | [Github](https://github.com/flock-io) | - | - | - |
 | [Timpi](https://timpi.io) | Decentralized Search Engine & Index  | - | - | - | - |
 | [FreeChat](https://twitter.com/Freeture_Chat) | Web3 Social | - | - | - | - |
