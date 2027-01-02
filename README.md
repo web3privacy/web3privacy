@@ -287,6 +287,7 @@ Feel free to contribute to this database via forking and submitting a PR via Git
 | [TACEO](https://www.taceo.io) | Decentralized Computing with Privacy | - | - | - | public |
 | [Aleph.im](https://aleph.im) | Open source DePIN (confidential VMs, indexing, web hosting, storage, databases, compute, AI...) | [GitHub](https://github.com/aleph-im) | live | multichain | [Public](https://www.linkedin.com/company/aleph-im/people/) |
 | [LibertAI](https://libertai.io) | Confidential AI inference platform built on top of Aleph.im decentralized cloud & TEEs, proposing various AI solutions (chat UI, APIs, AI Agents...). | [GitHub](https://github.com/Libertai) | live | Base, Solana | anon |
+| [inference.watch](https://inference.watch) | Live observatory tracking 137 decentralized and confidential AI networks plus a zero-KYC, zero-log OpenAI and Anthropic meta-router across 20 DeAI and hardware TEE pools (214+ tokens via NEAR Intents, Base USDC x402, Ed25519 receipts). | [GitHub](https://github.com/theYahia/inferencewatch-adapters) | live | multichain | - |
 
 
 ## Layer 2
